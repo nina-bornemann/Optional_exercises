@@ -36,6 +36,24 @@ public class PersonRepository {
         return favDayList;
     }
 
+    public Optional<String> getPersonById(String id) {
+        for (Person p : personList) {
+            if (p.id().equals(id)) {
+                return Optional.of(p.name() + ", Favorite Day: " + p.favDay().getDayInWeek());
+            }
+        }
+        return Optional.empty();
+    }
+
+    public Optional<Person> getPersonByName(String name) {
+        for (Person p : personList) {
+            if (p.name().equals(name)) {
+                return Optional.of(p);
+            }
+        }
+        return Optional.empty();
+    }
+
     public List<Person> getPersonList() {
         return personList;
     }

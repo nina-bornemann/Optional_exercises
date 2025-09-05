@@ -25,6 +25,13 @@ public class Main {
         System.out.println(personRepo.countPersonsByGender());
         System.out.println(personRepo.getFavDayofPersons());
 
+        System.out.println(personRepo.getPersonById("3"));
+        System.out.println(personRepo.getPersonById("12"));
+
+        System.out.println(personRepo.getPersonByName("Alex"));
+        System.out.println(personRepo.getPersonByName("Nina"));
+        System.out.println(personRepo.getPersonByName("Marie"));
+
     }
 
 
