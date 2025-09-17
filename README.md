@@ -1,3 +1,5 @@
+[![Java CI with Maven](https://github.com/nina-bornemann/Optional_exercises/actions/workflows/maven.yml/badge.svg)](https://github.com/nina-bornemann/Optional_exercises/actions/workflows/maven.yml) 
+
 ## 🙆‍♀️ Person Repository Project
 
 A simple Java project demonstrating the use of enums, classes, and collections to manage and query a list of people.
